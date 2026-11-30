@@ -1,4 +1,85 @@
-> **Ovia Inc fork** — We maintain this fork of [jaredpalmer/kev](https://github.com/jaredpalmer/kev), a tiny family of Jev-like decision models built on Qwen3.5 that can be trained and run locally. Small, ownable decision models are a core interest in our context engineering work — deciding should not always mean generating. Upstream credit: Jared Palmer and contributors. License: Apache-2.0 (see LICENSE). The upstream project is documented below.
+# Ovia Inc: Kev (fork of jaredpalmer/kev)
+
+![Ovia Inc — the Kev model family, the 0.8B, 4B, and 9B decision models from the upstream project](docs/kev-family.png)
+
+We maintain this fork of [jaredpalmer/kev](https://github.com/jaredpalmer/kev), a small family of Jev-like decision models built on Qwen3.5 that a team can train and run on its own hardware, as the upstream text below states. Upstream credit: Jared Palmer and contributors. Licence: Apache-2.0 (see LICENSE).
+
+**Our main site:** https://oviainc.github.io/ai-services/
+
+**Upstream repository:** https://github.com/jaredpalmer/kev
+
+## What this is
+
+The trainable family seat of the decision models group in our collection:
+
+- The complete upstream project at the fork point: pretrained weights, training code, and evaluation data for three model sizes (0.8B, 4B, and 9B), with a web playground and frozen evaluation suites linked from the upstream header.
+- Typed questions in one request: yes/no, multiple choice, and rating questions sharing one input text, with questions that cannot read each other, as upstream describes the API.
+- Local operation as a design point: runs on CUDA, ROCm, and Apple silicon (MLX), with the 4B and 9B models fitting a 32 GB Mac in upstream's serving notes, and an API that matches the System One shape named upstream, so an existing client can point at a local server.
+- An open research record: the upstream research log (PLAN.md, linked from the header badges) and the architecture account linked in the upstream text, preserved as part of the project.
+
+Upstream carries about 10,175 stars at the time of this pass.
+
+## Story
+
+Kev opened as a public project under jaredpalmer on September 17, 2026. The origin preserved in this repository is the ownability question in the decision model shelf: hosted decision services and converted large models both leave the decision layer in someone else's hands, while a small family with weights, training code, and frozen evaluation suites can be held, trained, and audited directly. Kev is that holding shape, built on Qwen3.5 and on the Jev architecture account linked upstream.
+
+We forked the project on September 24, 2026, at the September 23, 2026 snapshot (tip commit c9c1f85), into the decision models group of the Oviainc collection. In role, this fork is the trainable family seat: the seat a team reaches for when a decision model has to be its own, beside the engine seat (laya-ovia-inc), its local MLX runtime (laya-mlx-ovia-inc), and the no-training conversion route (AnyJev-ovia-inc).
+
+What we evaluate here is ownable decision making in practice:
+
+- **Size against quality**: 0.8B, 4B, and 9B on the same frozen suites: where the small model holds, and where size actually buys accuracy or calibration.
+- **Training in practice**: the upstream training path taken end to end on a decision problem of our own: data needed, time, and whether the result beats the pretrained weights.
+- **Option order and stability**: the playground used as upstream suggests, to check how option order moves answers, a known failure shape for choice questions.
+- **Serving shape**: local serving on Apple silicon and on CUDA hardware, read beside the Laya MLX runtime seat for latency and operating cost.
+
+Where the project fits our work:
+
+- **AI agents**: a direct fit: a decision model a team owns can sit inside an agent loop with no external dependency at the decision point.
+- **Context engineering**: a direct fit: trainable decisions over context (route, keep, compress, escalate) that improve from a team's own recorded outcomes.
+- **Business intelligence and data**: choice and rating questions over records and documents, with frozen suites as the regression base when the model or the data changes.
+- **Virtual production**: a lighter fit: selection and ranking decisions in a pipeline, where a small local model is easier to keep beside the material than a hosted service.
+
+## Languages
+
+Upstream ships no translated README editions in this repository, so the French and Spanish editions of the Ovia section follow here; the upstream body below stands in its original English.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. Kev figure sur l'étagère des modèles de décision de notre collection comme la famille entraînable : de petits modèles de décision, en trois tailles, qu'une équipe peut entraîner et exécuter sur son propre matériel. Nous évaluons la taille contre la qualité, l'entraînement en pratique, la stabilité des réponses et la forme de service local.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. Kev está en el estante de modelos de decisión de nuestra colección como la familia entrenable: pequeños modelos de decisión, en tres tamaños, que un equipo puede entrenar y ejecutar en su propio hardware. Evaluamos el tamaño frente a la calidad, el entrenamiento en la práctica, la estabilidad de las respuestas y la forma de servicio local.
+
+## Modifications by Ovia Inc
+
+Documentation only. Upstream code and content are unchanged from the fork point, except for documentation added by us: a short fork note on October 30, 2026, replaced by this expanded treatment (Ovia section, story, picture, language editions, and repository details) on November 30, 2026. Where a later commit in this repository says otherwise, that commit governs.
+
+## Sync status
+
+Moderately stale, by the numbers of this pass. This fork carries the September 23, 2026 snapshot (tip commit c9c1f85) plus documentation commits of our own. A cross-repository compare at this pass records the fork as ahead by 1 documentation commit and behind by 107 commits, at merge base c9c1f85, with upstream last pushed on November 25, 2026 at the time of this pass. No sync was applied in this pass; a reviewed sync is recommended in the rotation ledger.
+
+## Related repositories
+
+- [ai-services](https://github.com/Oviainc/ai-services): our flagship site: AI agents, machine learning in production, and AI products for business
+- [laya-ovia-inc](https://github.com/Oviainc/laya-ovia-inc): the decision engine seat: typed decisions in a single forward pass, in 100+ languages
+- [laya-mlx-ovia-inc](https://github.com/Oviainc/laya-mlx-ovia-inc): the native MLX runtime for Laya decisions on Apple silicon
+- [AnyJev-ovia-inc](https://github.com/Oviainc/AnyJev-ovia-inc): the conversion route: any large model turned into a decision model, with no training
+- [nimble-ovia-inc](https://github.com/Oviainc/nimble-ovia-inc): local typed decisions with contrastive data curation and model evaluation
+
+## Working with us
+
+Start from our site: https://oviainc.github.io/ai-services/: the contact form there is the fastest way to reach us.
+
+## Licence
+
+Apache-2.0, as recorded in the LICENSE file in this fork and upstream. Upstream credit remains with Jared Palmer and contributors.
+
+---
+
+Ovia Inc: Artificial Intelligence and Context Engineering. Based in Canada, working wherever the work is.
+
+---
 
 # Kev
 
