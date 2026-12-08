@@ -45,11 +45,11 @@ Upstream ships no translated README editions in this repository, so the French a
 
 ### OVIA en français
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. Kev figure sur l'étagère des modèles de décision de notre collection comme la famille entraînable : de petits modèles de décision, en trois tailles, qu'une équipe peut entraîner et exécuter sur son propre matériel. Nous évaluons la taille contre la qualité, l'entraînement en pratique, la stabilité des réponses et la forme de service local.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. Kev figure sur l'étagère des modèles de décision de notre collection comme la famille entraînable : de petits modèles de décision, en trois tailles, qu'une équipe peut entraîner et exécuter sur son propre matériel. Nous évaluons la taille contre la qualité, l'entraînement en pratique, la stabilité des réponses et la forme de service local.
 
 ### OVIA en español
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. Kev está en el estante de modelos de decisión de nuestra colección como la familia entrenable: pequeños modelos de decisión, en tres tamaños, que un equipo puede entrenar y ejecutar en su propio hardware. Evaluamos el tamaño frente a la calidad, el entrenamiento en la práctica, la estabilidad de las respuestas y la forma de servicio local.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. Kev está en el estante de modelos de decisión de nuestra colección como la familia entrenable: pequeños modelos de decisión, en tres tamaños, que un equipo puede entrenar y ejecutar en su propio hardware. Evaluamos el tamaño frente a la calidad, el entrenamiento en la práctica, la estabilidad de las respuestas y la forma de servicio local.
 
 ## Modifications by Ovia Inc
 
